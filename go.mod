@@ -9,9 +9,9 @@ godebug default=go1.27
 require (
 	github.com/coreos/go-oidc/v3 v3.21.0
 	github.com/go-jose/go-jose/v4 v4.1.9
-	k8s.io/api v0.0.0-20261120203459-a0ba5b590187
-	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
-	k8s.io/client-go v0.0.0-20261120002205-e26923da3eca
+	k8s.io/api v0.0.0-20261205064148-6d51558cb9d7
+	k8s.io/apimachinery v0.0.0-20261205063337-a566a3a439e7
+	k8s.io/client-go v0.0.0-20261121004326-96596e7a999d
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 )
@@ -48,3 +48,5 @@ require (
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace k8s.io/ktesting => k8s.io/ktesting v0.0.0-20261117202554-b7616fe33451
