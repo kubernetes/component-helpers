@@ -10,7 +10,7 @@ require (
 	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/go-jose/go-jose/v4 v4.1.9
 	k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe
-	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06
+	k8s.io/apimachinery v0.0.0-20261217162406-2f186e6d462f
 	k8s.io/client-go v0.0.0-20261217014906-077f30143b2f
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
